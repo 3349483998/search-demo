@@ -1,0 +1,16 @@
+# 忽略 API 密钥文件
+.env
+
+# 忽略本地向量数据库（数据量大且是本地索引）
+my_vector_db/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略虚拟环境
+venv/
+.venv
+
+# 忽略 Streamlit 的临时配置
+.streamlit/
